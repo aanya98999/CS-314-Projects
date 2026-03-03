@@ -3,25 +3,7 @@ import javax.swing.JFileChooser;
 import java.io.*;
 import java.nio.ByteBuffer;
 import java.nio.channels.FileChannel;
-/*  Student information for assignment:
- *
- *  On <MY|OUR> honor, <Aanya  and <NAME2),
- *  this programming assignment is <MY|OUR> own work
- *  and <I|WE> have not provided this code to any other student.
- *
- *  Number of slip days used: 2
- *
- *  Student 1 (Student whose Canvas account is being used)
- *  UTEID:
- *  email address: aanyag@utexas.edu
- *  Grader name: Alisha/Jyotsana
- *  Section number:
- *
- *  Student 2
- *  UTEID:
- *  email address:
- *
- */
+
 public class HuffMark {
     protected static JFileChooser ourOpenChooser = new JFileChooser(System
             .getProperties().getProperty("user.dir"));
